@@ -1,0 +1,4 @@
+propulsion,trips,missing_start_station,missing_end_station,known_start_battery,known_end_battery,known_battery_pairs,battery_change_sum
+electric,2857157,56334,69724,1394552,1395872,1394344,4718832.0
+human,22320019,7667360,8193842,366,366,366,61.0
+unknown,33451,103,151,51,51,51,157.0

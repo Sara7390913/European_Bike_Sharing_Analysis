@@ -1,0 +1,13 @@
+.idea/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+**/full/dataset/
+**/dataset.zip
+
+# Review package
+full/
+.env
+*.zip
+*.log

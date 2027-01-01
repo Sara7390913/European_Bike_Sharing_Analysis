@@ -1,0 +1,26 @@
+{
+  "raw_rows": 25210627,
+  "raw_columns": 13,
+  "clean_rows": 25210627,
+  "duplicate_hash_candidates": 0,
+  "quality_checks": {
+    "invalid_date": 0,
+    "unknown_city": 0,
+    "nonpositive_or_nonfinite_measure": 0,
+    "invalid_coordinates": 0,
+    "missing_bike_id": 0,
+    "invalid_battery_start": 0,
+    "invalid_battery_end": 0,
+    "excluded_core_rows": 0
+  },
+  "date_min_local": "2022-08-26",
+  "date_max_local": "2023-07-16",
+  "city_ids_with_trips": 267,
+  "city_reference_count": 267,
+  "bike_reference_count": 88436,
+  "bike_type_reference_count": 121,
+  "plot_sample_rows": 37771,
+  "plot_sampling_fraction": 0.0015,
+  "plot_seed": 42,
+  "source_release_sha256": "2556feed26836a4e9384bf1d6f5bde3ddabe29ea2648cffd9b9da9150e73cd5c"
+}

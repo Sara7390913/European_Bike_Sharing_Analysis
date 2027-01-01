@@ -1,0 +1,6 @@
+Local relational query test: SQLite with YEAR/MONTH date functions registered (NOT a live MySQL server).
+Scheme totals and observed days matched: 267
+Monthly totals matched: 12
+Propulsion totals and weighted means matched: 3
+Total trips matched exactly: 25,210,627
+PASS. Live MySQL execution remains to be verified on Sara’s machine.

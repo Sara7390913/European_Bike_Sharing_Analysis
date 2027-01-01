@@ -1,0 +1,14 @@
+field,missing_raw,missing_pct
+bike_id,0,0.0
+city_id,0,0.0
+time_start,0,0.0
+lon_start,0,0.0
+lat_start,0,0.0
+lon_end,0,0.0
+lat_end,0,0.0
+station_id_start,7723797,30.63706824903641
+station_id_end,8263717,32.77870478984914
+battery_start,23815658,94.46674214013004
+battery_end,23814338,94.46150625289883
+duration,0,0.0
+distance,0,0.0

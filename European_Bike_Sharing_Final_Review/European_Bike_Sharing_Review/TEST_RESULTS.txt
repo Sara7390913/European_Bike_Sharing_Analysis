@@ -1,0 +1,4 @@
+Full archive sha256 matched source Git LFS pointer.
+Full preparation run finished successfully: 25,210,627 raw and eligible records, no repeated raw-row hash candidates, 267 scheme IDs, 68,141 city/day/propulsion rows, 72 hour/propulsion rows, 37,771 plot-sample records.
+All 20 notebook code cells executed sequentially in a fresh Python process (Matplotlib Agg; captured normal notebook output, 13 figures). No code-cell errors. Notebook JSON validated.
+SQL exact counts and aggregate weighted means checked with local SQLite relational test (see SQL_QUERY_CHECKS.txt). This is not a live MySQL test. MySQL 8.4.13.1 initialization succeeded, but the development environment denied socket communication; Sara must demonstrate the live MySQL check on her computer.
